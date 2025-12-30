@@ -8,5 +8,5 @@ MOBILITY PART
 
 ASSEMBLY
 
-<img width="1327" height="758" alt="Screenshot 2025-12-30 171041" src="https://github.com/user-attachments/assets/aab92056-198e-4ee8-a536-3cd6129aebb3" />
+<img width="1311" height="757" alt="Screenshot 2025-12-30 172234" src="https://github.com/user-attachments/assets/3603f876-787a-479d-acb1-9cfb0a5f95a6" />
 

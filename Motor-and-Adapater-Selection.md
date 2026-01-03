@@ -2,151 +2,127 @@
 
 ### Given:
 Total moving mass  
-= 538.31 gms  
+= 2 kg
 
-Conversion to force (as followed in calculations):  
-538.31 × 10 = **5383.1 N**
+Weight used directly:  
+W = 2 kg
 
-Coefficient of friction between wheel and surface:  
-μ = **0.13**
+Coefficient of friction between wheel and acrylic sheet:  
+μ = 0.13
 
 ---
 
 ### Net horizontal force required:
 F = μ × W  
-F = 0.13 × 5383.1  
-F = **699.80 N**
+F = 0.13 × 2  
+F = 0.26 kg.m/s^2
 
----
+
 
 ### Torque required at motor shaft:
-Assume wheel radius,  
-r = 30 mm = 0.03 m  
+Radius of wheel (acrylic sheet):  
+r = 6.5 cm
 
 T = F × r  
-T = 699.80 × 0.03  
-T = **20.99 N-m**
+T = 0.26 × 6.5  
+T = 1.69 kg-cm
 
----
+
 
 ### Total torque (including F.O.S = 1.5):
-T = 20.99 × 1.5  
-T = **31.48 N-m**
+T = 1.69 × 1.5  
+T = 2.54 kg-cm
 
----
+
 
 ### Motor speed:
-N = **150 RPM**
+N = 150 RPM
 
----
+
 
 ### Power required:
-P = (2πNT) / 60  
+P = (2 × π × 150 × 2.54) / 60  
+P ≈ 39.9 kg-cm/min
 
-P = (2 × π × 150 × 31.48) / 60  
-P ≈ **494.7 W**
 
----
-
-### THEREFORE:
-The motor selected is a **150 RPM BO Motor** capable of producing  
-**≥ 31.5 N-m torque** with adequate power rating.
-
----
 
 ## 28BYJ-48 STEPPER MOTOR CALCULATIONS
 
 ### Motor specifications:
-- Rated voltage: **5V**
-- Gear reduction ratio: **64:1**
-- Holding torque: **0.03 N-m**
-- Rated current: **240 mA**
+- Rated voltage: 5V
 
----
+### Required torque:
+T_required = 1.69 kg-cm
 
-### Required torque (from axis calculation):
-T_required = **413 N-mm**  
-= **0.413 N-m**
 
----
 
 ### Available torque from motor:
-T_available = **0.03 N-m**
+T_available = 0.306 kg-cm
 
----
+
 
 ### Torque comparison:
 Safety ratio = T_available / T_required  
 
-= 0.03 / 0.413  
-= **0.072**
+= 0.306 / 1.69  
+= 0.181
 
----
+
 
 ### Result:
-Available torque is only **7.2% of the required torque**
+Available torque is 18.1% of the required torque**
 
----
 
-### THEREFORE:
-The **28BYJ-48 stepper motor is NOT suitable** for this application  
-as it cannot overcome frictional and back-driving torque.
 
----
+### Power capability (motor side):
+Motor speed ≈ 15 RPM
+
+
+P = (2 × π × 15 × 0.306) / 60  
+P ≈ 0.48 kg-cm/min
+
+
 
 ## SERVO MOTOR CALCULATIONS
 
 ### Given:
-Total mass to be lifted  
-= **58.08 gms**
 
-Total force:
-58.08 × 9.8 = **569.76 N**
+Weight used directly:  
+W = 2 kg
 
----
 
-### Lever arm length:
-r = **40 mm = 0.04 m**
 
----
+### Wheel radius:
+r = 6.5 cm
+
+
 
 ### Torque required:
-T = F × r  
-T = 569.76 × 0.04  
-T = **22.79 N-m**
+T = W × r  
+T = 2 × 6.5  
+T = 13 kg-cm
 
----
+
 
 ### Total torque (including F.O.S = 1.5):
-T = 22.79 × 1.5  
-T = **34.18 N-m**
+T = 13 × 1.5  
+T = 19.5 kg-cm
 
----
 
-### Servo torque conversion:
-1 kg-cm = 0.098 N-m  
 
-Required torque in kg-cm:
-34.18 / 0.098 ≈ **349 kg-cm**
+### Servo speed (typical):
+N ≈ 60 RPM
 
----
 
-### Servo motor specification:
-- Typical 9g servo torque: **1–2 kg-cm**
-- Current rating: **650 mA**
 
----
+### Power required:
 
-### THEREFORE:
-A **9g servo motor is NOT sufficient** for this application.  
-A **high-torque servo motor (≥ 350 kg-cm)** is required.
 
----
+P = (2 × π × 60 × 19.5) / 60  
+P ≈ 122.6 kg-cm/min
 
-## FINAL SUMMARY
 
-| Motor Type | Suitability | Remarks |
-|-----------|------------|---------|
-| 150 RPM BO Motor | ✔ Suitable | Provides required torque and speed |
-| 28BYJ-48 Stepper | ✖ Not Suitable | Very low torque |
-| 9g Servo Motor | ✖ Not Suitable | Torque far below requirement |
+
+
+
+

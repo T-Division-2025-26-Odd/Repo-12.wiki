@@ -122,6 +122,68 @@ P = (2 × π × 60 × 19.5) / 60
 P ≈ 122.6 kg-cm/min
 
 
+##DC Motor(30rpm)
+Given Data (DC Motor)
+
+Speed,
+N=30 rpm
+Diameter of wheel,
+𝐷=6.5cm
+=0.065m
+Radius,
+𝑟=𝐷/2
+=3.25cm
+=0.0325m
+
+Weight,
+𝑊=2 kg
+
+Sliding surface: Acrylic sheet
+Density of acrylic: 1.185 g/cm³ 
+Coefficient of friction 
+𝜇=0.3
+
+
+## Horizontal Force Calculation
+𝐹=𝜇×𝑊
+=0.3×2
+=0.6N
+
+
+## Torque Calculation (N·m)
+𝑇=𝐹×𝑟
+=0.6×0.0325
+=0.0195N\m
+
+
+##Torque Conversion to kg·cm
+
+Conversion:
+
+1kgf=9.81N
+𝑇(kg\cm)=
+=T(N\pm)*9.81*100
+=0.0195*100*9.81
+​≈0.20kg\cm
+
+
+##Power Calculation
+
+Given formula:
+𝑃=(2𝜋𝑁𝑇)/60
+​Substitute values:
+𝑃=(2𝜋×30×0.0195)/60
+=0.0613W
+​
+
+	​
+​
+	​
+
+	​
+
+
+
 
 
 

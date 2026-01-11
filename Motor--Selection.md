@@ -1,4 +1,4 @@
-## BO MOTOR (150 RPM) CALCULATIONS
+## BO MOTOR CALCULATIONS
 
 ### Given:
 Total moving mass  
